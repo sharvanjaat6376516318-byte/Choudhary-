@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin — Royal Ludo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell admin-shell">
+    <header class="topbar"><div><span class="brand-mark">♛</span><strong>ROYAL LUDO ADMIN</strong></div><a class="admin-link" href="../player/index.html">Player</a></header>
+    <section class="admin-layout">
+      <aside class="admin-card"><h2>Players</h2><div id="playerEditor"></div></aside>
+      <section class="admin-card status-card">
+        <h2>Game Control</h2><div class="status-grid"><div><small>Status</small><strong id="gameStatus">Ready</strong></div><div><small>Turn</small><strong id="adminTurn">Red</strong></div></div>
+        <label>Dice mode<select id="diceMode"><option value="random">Random dice</option><option value="6">Always roll 6</option><option value="1">Always roll 1</option></select></label>
+        <div class="admin-actions"><button class="primary-btn" id="startBtn">Start game</button><button class="secondary-btn" id="pauseBtn">Pause</button><button class="danger-btn" id="resetBtn">Reset</button></div>
+      </section>
+      <aside class="admin-card"><h2>Live Game</h2><pre id="liveState">Loading...</pre></aside>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>
